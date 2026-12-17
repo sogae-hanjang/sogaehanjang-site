@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sogaehanjang.com/sitemap.xml
