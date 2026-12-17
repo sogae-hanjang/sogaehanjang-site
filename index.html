@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소개한장 | 원페이지 홈페이지 제작</title>
+<meta name="description" content="인스타그램 아이디만 DM으로 보내주세요. 소개부터 가격·시간표, 상담 연결까지 한 페이지로 만드는 무료 시안을 먼저 보여드립니다. 오픈 특가 19.9만원, 월 관리비 0원.">
+<meta property="og:title" content="소개한장 | 원페이지 홈페이지 제작">
+<meta property="og:description" content="소개 → 가격·시간표 → 상담까지 한 페이지로. 무료 시안 먼저, 오픈 특가 19.9만원, 월 관리비 0원.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sogaehanjang.com/">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--mint:#dff3ec;--mint2:#0e7c66;--ink:#14201c;--sub:#5b6b66;--line:#e3ebe8;--bg:#fbfdfc}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px 110px}
+header{padding:22px 0 8px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:20px;font-weight:800;letter-spacing:-.02em}
+.logo span{color:var(--mint2)}
+.h-cta{font-size:14px;font-weight:700;color:var(--mint2);text-decoration:none}
+.hero{background:var(--mint);border-radius:24px;padding:36px 24px 30px;margin-top:14px}
+.chip{display:inline-block;background:#fff;color:var(--mint2);font-size:13px;font-weight:800;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+h1{font-size:34px;line-height:1.22;letter-spacing:-.03em;font-weight:800}
+h1 em{font-style:normal;color:var(--mint2)}
+.hero p{margin-top:14px;color:#33514a;font-size:16px}
+.flow{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}
+.flow b{background:#fff;border-radius:12px;padding:9px 13px;font-size:14px}
+.flow i{align-self:center;color:var(--mint2);font-style:normal;font-weight:800}
+.btn{display:block;text-align:center;background:var(--ink);color:#fff;text-decoration:none;font-weight:800;font-size:17px;padding:17px;border-radius:16px;margin-top:24px}
+.btn small{display:block;font-size:13px;font-weight:600;opacity:.75;margin-top:2px}
+section{margin-top:44px}
+h2{font-size:24px;letter-spacing:-.02em;font-weight:800}
+.lead{color:var(--sub);margin-top:8px;font-size:15px}
+.cards{display:grid;gap:12px;margin-top:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{font-size:17px;font-weight:800}
+.card p{color:var(--sub);font-size:14px;margin-top:5px}
+.price{background:var(--ink);color:#fff;border-radius:24px;padding:30px 24px;margin-top:18px}
+.price .was{color:#9fb8b1;text-decoration:line-through;font-weight:700}
+.price .now{font-size:40px;font-weight:800;letter-spacing:-.03em;margin:4px 0 2px}
+.price .now small{font-size:16px;font-weight:700;color:#cfe6de}
+.price ul{list-style:none;margin-top:18px;display:grid;gap:10px;font-size:15px}
+.price li::before{content:"✓ ";color:#5fd3b3;font-weight:800}
+.sample{display:block;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;text-decoration:none;color:var(--ink)}
+.sample .tag{font-size:12px;font-weight:800;color:var(--mint2)}
+.sample h3{font-size:18px;font-weight:800;margin-top:4px}
+.sample p{color:var(--sub);font-size:14px;margin-top:4px}
+.sample .go{margin-top:12px;font-weight:800;font-size:14px;color:var(--mint2)}
+.steps{display:grid;gap:0;margin-top:18px}
+.step{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.step:last-child{border-bottom:0}
+.num{flex:0 0 30px;height:30px;border-radius:50%;background:var(--mint);color:var(--mint2);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:14px}
+.step h3{font-size:16px;font-weight:800}
+.step p{color:var(--sub);font-size:14px;margin-top:2px}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:10px}
+summary{font-weight:800;cursor:pointer;font-size:15px}
+details p{color:var(--sub);font-size:14px;margin-top:8px}
+footer{margin-top:52px;color:var(--sub);font-size:13px;text-align:center}
+.fixed{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(251,253,252,.92);backdrop-filter:blur(8px)}
+.fixed a{display:block;max-width:600px;margin:0 auto;text-align:center;background:var(--mint2);color:#fff;text-decoration:none;font-weight:800;font-size:16px;padding:16px;border-radius:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">소개<span>한장</span></div>
+  <a class="h-cta" href="https://www.instagram.com/sogaehanjang/">인스타그램 →</a>
+</header>
+
+<div class="hero">
+  <span class="chip">무료 시안 먼저 보여드려요</span>
+  <h1>인스타만으로는<br>부족한 소개,<br><em>한 페이지</em>로 끝내세요</h1>
+  <p>게시물 속에 흩어진 가격·시간표·위치를 손님이 궁금해하는 순서대로 정리해드립니다. 인스타그램 아이디만 DM으로 보내주세요.</p>
+  <div class="flow"><b>소개</b><i>→</i><b>가격 · 시간표</b><i>→</i><b>상담 · 예약</b></div>
+  <a class="btn" href="https://www.instagram.com/sogaehanjang/">DM으로 무료 시안 받기<small>인스타그램 아이디만 보내주시면 됩니다</small></a>
+</div>
+
+<section>
+  <h2>이런 가게에 맞아요</h2>
+  <p class="lead">홈페이지 없이 인스타그램만 운영 중이라면, 손님은 가격과 시간표를 찾다가 그냥 나가버립니다.</p>
+  <div class="cards">
+    <div class="card"><h3>🏋️ 운동센터 · 클래스</h3><p>프로그램, 시간표, 이용 요금, 체험 신청까지 한 번에</p></div>
+    <div class="card"><h3>📚 학원 · 공방 · 수업</h3><p>커리큘럼, 수강료, 개강 일정, 상담 연결까지</p></div>
+    <div class="card"><h3>💈 뷰티 · 카페 · 소상공인</h3><p>메뉴와 가격, 운영시간, 오시는 길, 예약 연결까지</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>가격</h2>
+  <div class="price">
+    <div class="was">정가 50만원</div>
+    <div class="now">오픈 특가 19.9만원 <small>부가세 별도</small></div>
+    <ul>
+      <li>무료 시안 먼저 확인하고 결정</li>
+      <li>월 관리비 0원</li>
+      <li>모바일 · PC 모두 대응</li>
+      <li>수정 3회 무료, 이후 1회 1만원</li>
+      <li>상담 · 예약 채널 연결</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>샘플 페이지</h2>
+  <p class="lead">실제로 눌러보실 수 있는 샘플입니다. 내 가게도 이런 형태로 만들어드려요.</p>
+  <div class="cards">
+    <a class="sample" href="/ganji/"><span class="tag">운동센터 샘플</span><h3>크로스핏간지</h3><p>프로그램 · 시간표 · 요금 · 오시는 길</p><div class="go">샘플 열어보기 →</div></a>
+    <a class="sample" href="/yangju/"><span class="tag">운동센터 샘플</span><h3>양주하이록스</h3><p>운동 스테이션 · 수업 안내 · 체험 신청</p><div class="go">샘플 열어보기 →</div></a>
+    <a class="sample" href="/code/"><span class="tag">운동센터 샘플</span><h3>코드트레이닝</h3><p>프로그램 · 운영시간 · 상담 연결</p><div class="go">샘플 열어보기 →</div></a>
+  </div>
+</section>
+
+<section>
+  <h2>진행 순서</h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><div><h3>인스타그램 아이디 DM</h3><p>자료 준비는 저희가 합니다. 아이디만 보내주세요.</p></div></div>
+    <div class="step"><div class="num">2</div><div><h3>무료 시안 확인</h3><p>내 가게 정보로 만든 첫 화면 시안을 먼저 보여드립니다.</p></div></div>
+    <div class="step"><div class="num">3</div><div><h3>마음에 들면 완성</h3><p>부족한 정보만 체크리스트로 받아 페이지를 완성합니다.</p></div></div>
+    <div class="step"><div class="num">4</div><div><h3>주소 연결 · 오픈</h3><p>인스타그램 프로필 링크에 걸어 바로 쓰실 수 있어요.</p></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>자주 묻는 질문</h2>
+  <details><summary>인스타그램만 보고 만들 수 있나요?</summary><p>네. 게시물과 프로필에서 소개·프로그램·위치 같은 정보를 모으고, 가격·시간표처럼 인스타에 없는 정보는 체크리스트로 짧게 여쭤봅니다.</p></details>
+  <details><summary>매달 나가는 비용이 있나요?</summary><p>월 관리비는 0원입니다. 제작비 한 번으로 끝납니다.</p></details>
+  <details><summary>시안만 보고 안 해도 되나요?</summary><p>네. 무료 시안을 먼저 보시고, 마음에 들 때만 진행하시면 됩니다.</p></details>
+  <details><summary>내용을 바꾸고 싶으면요?</summary><p>수정 3회까지 무료이고, 이후에는 1회 1만원으로 반영해드립니다.</p></details>
+</section>
+
+<footer>소개한장 · 원페이지 홈페이지 제작<br>문의는 인스타그램 DM으로 주세요</footer>
+</div>
+<div class="fixed"><a href="https://www.instagram.com/sogaehanjang/">DM으로 무료 시안 받기</a></div>
+</body>
+</html>
