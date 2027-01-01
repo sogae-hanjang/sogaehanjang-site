@@ -6,7 +6,8 @@
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
 <title>오설하 ♥ 박성훈 — 커플 홈페이지 샘플</title>
-<meta name="description" content="오설하와 남자친구 박성훈, 두 사람의 이야기를 담은 커플 홈페이지 샘플" />
+<link rel="canonical" href="https://sogaehanjang.com/oseolha/" />
+<meta name="description" content="오설하(@seolho)와 남자친구 박성훈, 두 사람의 이야기를 담은 커플 홈페이지 샘플" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -48,6 +49,16 @@
   .hero .cta{display:inline-flex;align-items:center;min-height:50px;margin-top:24px;padding:12px 28px;border-radius:999px;
     background:var(--rose);color:#fff;text-decoration:none;font-weight:800;font-size:15.5px;box-shadow:0 10px 26px rgba(194,46,82,.45)}
   .hero .cta:hover{background:var(--rose-deep)}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
+  .hero .actions .cta{margin-top:0}
+  .hero .handle-chip{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:12px 22px;border-radius:999px;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.55);color:#fff;text-decoration:none;
+    font-weight:800;font-size:15.5px;backdrop-filter:blur(6px)}
+  .hero .handle-chip:hover{background:rgba(255,255,255,.28)}
+  .handle-chip svg,.person .handle svg{width:18px;height:18px;flex:none}
+  .person .handle{display:inline-flex;align-items:center;gap:7px;margin:2px 0 12px;padding:7px 14px;border-radius:999px;
+    background:var(--rose-soft);color:var(--rose-deep);text-decoration:none;font-weight:800;font-size:14.5px}
+  .person .handle:hover{text-decoration:underline}
 
   section{padding:56px 0 10px}
   .sec-head{text-align:center;margin-bottom:30px}
@@ -141,7 +152,6 @@
   .lightbox .close{position:absolute;top:max(16px,env(safe-area-inset-top,0px));right:16px;width:48px;height:48px;border-radius:50%;
     border:0;background:rgba(255,255,255,.16);color:#fff;font-size:22px;line-height:1}
 </style>
-<link rel="canonical" href="https://sogaehanjang.com/oseolha/" />
 </head>
 <body>
 
@@ -152,7 +162,10 @@
     <p class="over">SEOLHA &amp; SUNGHOON</p>
     <h1>오설하<span class="heart" aria-hidden="true">♥</span>박성훈</h1>
     <p class="lead">설하의 하루에 성훈이 함께해요.<br />두 사람이 만들어가는 소소하고 반짝이는 이야기.</p>
-    <a class="cta" href="#couple">둘의 이야기 보기</a>
+    <div class="actions">
+      <a class="cta" href="#couple">둘의 이야기 보기</a>
+      <a class="handle-chip" href="https://www.instagram.com/seolho/" target="_blank" rel="noopener noreferrer" aria-label="오설하 인스타그램 @seolho 열기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>@seolho</a>
+    </div>
   </div>
 </header>
 
@@ -169,6 +182,7 @@
         <div class="initial" aria-hidden="true">설</div>
         <div class="role">여자친구</div>
         <h3>오설하</h3>
+        <a class="handle" href="https://www.instagram.com/seolho/" target="_blank" rel="noopener noreferrer" aria-label="오설하 인스타그램 @seolho 열기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>@seolho</a>
         <p>이 페이지의 주인공. 성훈과 함께하는 모든 순간을 소중히 모으는 중이에요.</p>
       </article>
       <div class="amp" aria-hidden="true">♥</div>
@@ -176,6 +190,7 @@
         <div class="initial" aria-hidden="true">훈</div>
         <div class="role">남자친구</div>
         <h3>박성훈</h3>
+        <a class="handle" href="https://www.instagram.com/sunghun_16/" target="_blank" rel="noopener noreferrer" aria-label="박성훈 인스타그램 @sunghun_16 열기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg>@sunghun_16</a>
         <p>설하 곁을 든든하게 지키는 사람. 웃음이 필요한 순간마다 함께해요.</p>
       </article>
     </div>
